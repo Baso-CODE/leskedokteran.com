@@ -21,7 +21,7 @@ const ListKabLps = () => {
       <div className="parent-list-kota-lps">
         {kabupaten.map((item, index) => (
           <Link
-            to={`/les-privat-supercamp-utbk-snbt/${item.slug}`}
+            to={`/les-utbk-snbt-di-kabupaten/${item.slug}`}
             className="btn-kota"
             key={index}>
             {item.kota_kabupaten}

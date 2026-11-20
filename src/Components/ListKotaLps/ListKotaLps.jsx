@@ -33,7 +33,7 @@ const ListkotaLps = () => {
                 className="btn-kota"
                 key={index}
                 onClick={() => {
-                  window.location.href = `/bimbel-privat-supercamp-utbk-snbt/${item.slug}`;
+                  window.location.href = `/bimbel-utbk-snbt-di-kota/${item.slug}`;
                 }}
               >
                 {item.kota}

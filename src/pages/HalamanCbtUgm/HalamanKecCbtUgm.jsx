@@ -24,7 +24,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
 
-const DOMAIN = "https://bimbelsupercamp.com";
+const DOMAIN = "https://leskedokteran.com";
 
 const HalamanKecCbtUgm = () => {
   // =========================================
@@ -44,7 +44,7 @@ const HalamanKecCbtUgm = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `${DOMAIN}/bimbingan-privat-cbt-ugm/${encodeURIComponent(slugKecamatan)}`;
+  const canonicalUrl = `${DOMAIN}/bimbingan-cbt-ugm-di-kecamatan/${encodeURIComponent(slugKecamatan)}`;
 
   // =========================================
   // SEO METADATA

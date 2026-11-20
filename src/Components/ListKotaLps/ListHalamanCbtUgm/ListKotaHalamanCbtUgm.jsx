@@ -27,7 +27,7 @@ const ListKotaHalamanCbtUgm = () => {
               className="btn-kota"
               key={index}
               onClick={() => {
-                window.location.href = `/les-privat-cbt-ugm/${item.slug}`;
+                window.location.href = `/les-cbt-ugm-di-kota/${item.slug}`;
               }}>
               {item.kota}
             </Link>

@@ -23,7 +23,7 @@ const ListKelHalamanIupUgm = () => {
           <Link
             className="btn-kota"
             key={index}
-            to={`/bimbingan-privat-iup-ugm/${item.slug}`}>
+            to={`/guru-iup-ugm-di-kelurahan/${item.slug}`}>
             {item.kelurahan}
           </Link>
         ))}

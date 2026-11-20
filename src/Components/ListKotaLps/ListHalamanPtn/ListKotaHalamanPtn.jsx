@@ -30,7 +30,7 @@ const ListKotaHalamanPtn = () => {
               className="btn-kota"
               key={index}
               onClick={() => {
-                window.location.href = `/les-privat-masuk-ptn/${item.slug}`;
+                window.location.href = `/les-masuk-ptn-di-kota/${item.slug}`;
               }}>
               {item.kota}
             </Link>

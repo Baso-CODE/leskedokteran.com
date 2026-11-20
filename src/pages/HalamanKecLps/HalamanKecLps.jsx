@@ -26,7 +26,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
 
-const DOMAIN = "https://bimbelsupercamp.com";
+const DOMAIN = "https://leskedokteran.com";
 
 const HalamanKecLps = () => {
   // =========================================
@@ -46,7 +46,7 @@ const HalamanKecLps = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `${DOMAIN}/guru-privat-supercamp-utbk-snbt/${encodeURIComponent(slugKecamatan)}`;
+  const canonicalUrl = `${DOMAIN}/guru-utbk-snbt-di-kecamatan/${encodeURIComponent(slugKecamatan)}`;
 
   // =========================================
   // SEO METADATA

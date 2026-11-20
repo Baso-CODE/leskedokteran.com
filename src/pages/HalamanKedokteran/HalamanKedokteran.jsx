@@ -45,7 +45,7 @@ const HalamanKedokteran = () => {
 
         <link
           rel="canonical"
-          href="https://bimbelsupercamp.com/bimbel-masuk-kedokteran"
+          href="https://leskedokteran.com/bimbel-kedokteran"
         />
 
         {/* Open Graph (Sangat penting karena niche kedokteran sering dibagikan antar orang tua di WA) */}
@@ -60,11 +60,11 @@ const HalamanKedokteran = () => {
         />
         <meta
           property="og:url"
-          content="https://bimbelsupercamp.com/bimbel-masuk-kedokteran"
+          content="https://leskedokteran.com/bimbel-kedokteran"
         />
         <meta
           property="og:image"
-          content="https://bimbelsupercamp.com/images/banner.webp"
+          content="https://leskedokteran.com/images/banner.webp"
         />
 
         {/* Schema Markup JSON-LD: Menampilkan program sebagai layanan profesional di Google */}
@@ -78,7 +78,7 @@ const HalamanKedokteran = () => {
               provider: {
                 "@type": "EducationalOrganization",
                 name: "Bimbel LPS",
-                url: "https://bimbelsupercamp.com",
+                url: "https://leskedokteran.com",
               },
               description:
                 "Program bimbingan belajar khusus untuk persiapan masuk Fakultas Kedokteran melalui jalur SNBT, SIMAK UI, dan CBT UGM.",

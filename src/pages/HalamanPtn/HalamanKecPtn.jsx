@@ -24,7 +24,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
 
-const DOMAIN = "https://bimbelsupercamp.com";
+const DOMAIN = "https://leskedokteran.com";
 
 const HalamanKecPtn = () => {
   // =========================================
@@ -44,7 +44,7 @@ const HalamanKecPtn = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `${DOMAIN}/bimbingan-masuk-ptn/${encodeURIComponent(slugKecamatan)}`;
+  const canonicalUrl = `${DOMAIN}/bimbingan-ptn-di-kecamatan/${encodeURIComponent(slugKecamatan)}`;
 
   // =========================================
   // SEO METADATA

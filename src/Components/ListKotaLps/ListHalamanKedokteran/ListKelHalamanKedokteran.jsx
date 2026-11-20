@@ -22,7 +22,7 @@ const ListKelHalamanKedokteran = () => {
           <Link
             className="btn-kota"
             key={index}
-            to={`/guru-les-privat-masuk-kedokteran/${item.slug}`}>
+            to={`/guru-kedokteran-di-kelurahan/${item.slug}`}>
             {item.kelurahan}
           </Link>
         ))}

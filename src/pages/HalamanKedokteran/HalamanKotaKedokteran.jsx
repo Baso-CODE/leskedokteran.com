@@ -25,7 +25,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
 
-const DOMAIN = "https://bimbelsupercamp.com";
+const DOMAIN = "https://leskedokteran.com";
 
 const HalamanKotaKedokteran = () => {
   // =========================================
@@ -45,7 +45,7 @@ const HalamanKotaKedokteran = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `${DOMAIN}/les-privat-masuk-kedokteran/${encodeURIComponent(slugKota)}`;
+  const canonicalUrl = `${DOMAIN}/les-kedokteran-di-kota/${encodeURIComponent(slugKota)}`;
 
   // =========================================
   // SEO METADATA

@@ -26,7 +26,7 @@ const ListKotaHalamanKedokteran = () => {
               className="btn-kota"
               key={index}
               onClick={() => {
-                window.location.href = `/les-privat-masuk-kedokteran/${item.slug}`;
+                window.location.href = `/les-kedokteran-di-kota/${item.slug}`;
               }}>
               {item.kota}
             </Link>

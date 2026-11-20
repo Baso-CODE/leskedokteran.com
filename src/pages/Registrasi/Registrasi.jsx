@@ -74,7 +74,7 @@ export const Registrasi = () => {
         <link
           rel="canonical"
           href="
-https://bimbelsupercamp.com/registrasi"
+https://leskedokteran.com/registrasi"
         />
       </Helmet>
 

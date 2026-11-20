@@ -45,7 +45,7 @@ const HalamanSimakUi = () => {
 
         <link
           rel="canonical"
-          href="https://bimbelsupercamp.com/bimbel-simak-ui"
+          href="https://leskedokteran.com/persiapan-simak-ui"
         />
 
         {/* Open Graph (Optimal untuk WhatsApp Preview) */}
@@ -60,11 +60,11 @@ const HalamanSimakUi = () => {
         />
         <meta
           property="og:url"
-          content="https://bimbelsupercamp.com/bimbel-simak-ui"
+          content="https://leskedokteran.com/persiapan-simak-ui"
         />
         <meta
           property="og:image"
-          content="https://bimbelsupercamp.com/images/banner.webp"
+          content="https://leskedokteran.com/images/banner.webp"
         />
 
         {/* Schema Markup JSON-LD: Untuk Rich Snippets di Google */}
@@ -78,7 +78,7 @@ const HalamanSimakUi = () => {
               provider: {
                 "@type": "EducationalOrganization",
                 name: "Bimbel LPS",
-                url: "https://bimbelsupercamp.com",
+                url: "https://leskedokteran.com",
               },
               description:
                 "Bimbingan belajar khusus persiapan SIMAK UI Reguler, Paralel, dan Kelas Internasional (KKI).",

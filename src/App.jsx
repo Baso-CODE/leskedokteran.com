@@ -75,149 +75,149 @@ function App() {
           {/* SUPERCAMP LPS */}
           <Route
             exact
-            path="/bimbel-privat-supercamp-utbk-snbt/:id"
+            path="/bimbel-utbk-snbt-di-kota/:id"
             element={<HalamanKotaLps />}></Route>
           <Route
             exact
-            path="/les-privat-supercamp-utbk-snbt/:id"
+            path="/les-utbk-snbt-di-kabupaten/:id"
             element={<HalamanKabLps />}></Route>
           <Route
             exact
-            path="/guru-privat-supercamp-utbk-snbt/:kecSlug"
+            path="/guru-utbk-snbt-di-kecamatan/:kecSlug"
             element={<HalamanKecLps />}></Route>
           <Route
             exact
-            path="/bimbingan-privat-supercamp-utbk-snbt/:kelSlug"
+            path="/les-utbk-snbt-di-kelurahan/:kelSlug"
             element={<HalamanKelLps />}></Route>
 
           {/* HALAMAN PROGRAM MASUK PTN */}
           <Route
             exact
-            path="/bimbel-masuk-ptn"
+            path="/bimbel-persiapan-ptn"
             element={<HalamanPtn />}></Route>
           {/* KOTA */}
           <Route
             exact
-            path="/les-privat-masuk-ptn/:id"
+            path="/les-masuk-ptn-di-kota/:id"
             element={<HalamanKotaPtn />}></Route>
           {/* KAB */}
           <Route
             exact
-            path="/bimbel-les-privat-masuk-ptn/:id"
+            path="/bimbel-masuk-ptn-di-kabupaten/:id"
             element={<HalamanKabPtn />}></Route>
           {/* KEC */}
           <Route
             exact
-            path="/bimbingan-masuk-ptn/:kecSlug"
+            path="/bimbingan-ptn-di-kecamatan/:kecSlug"
             element={<HalamanKecPtn />}></Route>
           {/* KEL */}
           <Route
             exact
-            path="/guru-bimbel-masuk-ptn/:kelSlug"
+            path="/guru-privat-ptn-di-kelurahan/:kelSlug"
             element={<HalamanKelPtn />}></Route>
 
           {/* HALAMAN PROGRAM KEDOKTERAN */}
           <Route
             exact
-            path="/bimbel-masuk-kedokteran"
+            path="/bimbel-kedokteran"
             element={<HalamanKedokteran />}></Route>
           {/* KOTA */}
           <Route
             exact
-            path="/les-privat-masuk-kedokteran/:id"
+            path="/les-kedokteran-di-kota/:id"
             element={<HalamanKotaKedokteran />}></Route>
           {/* KAB */}
           <Route
             exact
-            path="/bimbingan-masuk-kedokteran/:id"
+            path="/bimbel-kedokteran-di-kabupaten/:id"
             element={<HalamanKabKedokteran />}></Route>
           {/* KEC */}
           <Route
             exact
-            path="/bimbel-les-privat-masuk-kedokteran/:kecSlug"
+            path="/les-kedokteran-di-kecamatan/:kecSlug"
             element={<HalamanKecKedokteran />}></Route>
           {/* KEL */}
           <Route
             exact
-            path="/guru-les-privat-masuk-kedokteran/:kelSlug"
+            path="/guru-kedokteran-di-kelurahan/:kelSlug"
             element={<HalamanKelKedokteran />}></Route>
 
           {/* HALAMAN PROGRAM SIMAK UI */}
           <Route
             exact
-            path="/bimbel-simak-ui"
+            path="/persiapan-simak-ui"
             element={<HalamanSimakUi />}></Route>
           {/* KOTA */}
           <Route
             exact
-            path="/les-privat-simak-ui/:id"
+            path="/les-simak-ui-di-kota/:id"
             element={<HalamanKotaSimakUi />}></Route>
           {/* KAB */}
           <Route
             exact
-            path="/bimbel-privat-simak-ui/:id"
+            path="/bimbel-simak-ui-di-kabupaten/:id"
             element={<HalamanKabSimakUi />}></Route>
           {/* KEC */}
           <Route
             exact
-            path="/bimbingan-simak-ui/:kecSlug"
+            path="/bimbingan-simak-ui-di-kecamatan/:kecSlug"
             element={<HalamanKecSimakUi />}></Route>
           {/* KEL */}
           <Route
             exact
-            path="/guru-les-privat-simak-ui/:kelSlug"
+            path="/guru-simak-ui-di-kelurahan/:kelSlug"
             element={<HalamanKelSimakUi />}></Route>
 
           {/* HALAMAN PROGRAM CBT UGM */}
           <Route
             exact
-            path="/bimbel-cbt-ugm"
+            path="/persiapan-cbt-ugm"
             element={<HalamanCbtUgm />}></Route>
           {/* KOTA */}
           <Route
             exact
-            path="/les-privat-cbt-ugm/:id"
+            path="/les-cbt-ugm-di-kota/:id"
             element={<HalamanKotaCbtUgm />}></Route>
           {/* KAB */}
           <Route
             exact
-            path="/bimbel-privat-cbt-ugm/:id"
+            path="/bimbel-cbt-ugm-di-kabupaten/:id"
             element={<HalamanKabCbtUgm />}></Route>
           {/* KEC */}
           <Route
             exact
-            path="/bimbingan-privat-cbt-ugm/:kecSlug"
+            path="/bimbingan-cbt-ugm-di-kecamatan/:kecSlug"
             element={<HalamanKecCbtUgm />}></Route>
           {/* KEL */}
           <Route
             exact
-            path="/guru-les-privat-cbt-ugm/:kelSlug"
+            path="/guru-cbt-ugm-di-kelurahan/:kelSlug"
             element={<HalamanKelCbtUgm />}></Route>
 
           {/* HALAMAN PROGRAM IUP UGM */}
           <Route
             exact
-            path="/bimbel-iup-ugm"
+            path="/persiapan-iup-ugm"
             element={<HalamanIupUgm />}></Route>
           {/* KOTA */}
           <Route
             exact
-            path="/bimbel-privat-iup-ugm/:id"
+            path="/bimbel-iup-ugm-di-kota/:id"
             element={<HalamanKotaIupUgm />}></Route>
           {/* KAB */}
           <Route
             exact
-            path="/les-privat-iup-ugm/:id"
+            path="/les-iup-ugm-di-kabupaten/:id"
             element={<HalamanKabIupUgm />}></Route>
           {/* KEC */}
           <Route
             exact
-            path="/bimbel-les-privat-iup-ugm/:kecSlug"
+            path="/bimbingan-iup-ugm-di-kecamatan/:kecSlug"
             element={<HalamanKecIupUgm />}></Route>
           {/* KEL */}
           <Route
             exact
-            path="/bimbingan-privat-iup-ugm/:kelSlug"
+            path="/guru-iup-ugm-di-kelurahan/:kelSlug"
             element={<HalamanKelIupUgm />}></Route>
           <Route path="*" element={<NotFound />} />
         </Routes>

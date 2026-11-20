@@ -25,7 +25,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
 
-const DOMAIN = "https://bimbelsupercamp.com";
+const DOMAIN = "https://leskedokteran.com";
 
 const HalamanKabIupUgm = () => {
   // =========================================
@@ -45,7 +45,7 @@ const HalamanKabIupUgm = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `${DOMAIN}/les-privat-iup-ugm/${encodeURIComponent(slugKabupaten)}`;
+  const canonicalUrl = `${DOMAIN}/les-iup-ugm-di-kabupaten/${encodeURIComponent(slugKabupaten)}`;
 
   // =========================================
   // SEO METADATA

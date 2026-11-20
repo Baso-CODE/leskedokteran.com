@@ -46,7 +46,7 @@ const HalamanPtn = () => {
 
         <link
           rel="canonical"
-          href="https://bimbelsupercamp.com/bimbel-masuk-ptn"
+          href="https://leskedokteran.com/bimbel-persiapan-ptn"
         />
 
         {/* Open Graph (Optimal untuk Share ke Orang Tua Siswa via WA) */}
@@ -61,11 +61,11 @@ const HalamanPtn = () => {
         />
         <meta
           property="og:url"
-          content="https://bimbelsupercamp.com/bimbel-masuk-ptn"
+          content="https://leskedokteran.com/bimbel-persiapan-ptn"
         />
         <meta
           property="og:image"
-          content="https://bimbelsupercamp.com/images/banner.webp"
+          content="https://leskedokteran.com/images/banner.webp"
         />
 
         {/* Schema Markup JSON-LD - Membuat Google memberikan 'Bintang' atau 'FAQ' di hasil pencarian */}
@@ -79,7 +79,7 @@ const HalamanPtn = () => {
               provider: {
                 "@type": "EducationalOrganization",
                 name: "Bimbel LPS",
-                url: "https://bimbelsupercamp.com",
+                url: "https://leskedokteran.com",
               },
               description:
                 "Program bimbingan belajar intensif persiapan UTBK SNBT, SIMAK UI, dan CBT UGM.",
