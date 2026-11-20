@@ -20,7 +20,7 @@ const ListKabHalamanSimakUi = () => {
       <div className="parent-list-kota-lps">
         {kabupaten.map((item, index) => (
           <Link
-            to={`/bimbel-privat-simak-ui/${item.slug}`}
+            to={`/bimbel-simak-ui-di-kabupaten/${item.slug}`}
             className="btn-kota"
             key={index}>
             {item.kota_kabupaten}

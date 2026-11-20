@@ -43,10 +43,7 @@ const HalamanCbtUgm = () => {
           content="bimbel cbt ugm, les privat cbt ugm, persiapan utul ugm, bimbel utul ugm terbaik, drilling soal cbt ugm, tutor privat ugm, karantina ptn ugm, Bimbel LPS"
         />
 
-        <link
-          rel="canonical"
-          href="https://bimbelsupercamp.com/bimbel-cbt-ugm"
-        />
+        <link rel="canonical" href="https://leskedokteran.com/persiapan-cbt-ugm" />
 
         {/* Open Graph (WhatsApp & Social Media) */}
         <meta property="og:type" content="website" />
@@ -60,11 +57,11 @@ const HalamanCbtUgm = () => {
         />
         <meta
           property="og:url"
-          content="https://bimbelsupercamp.com/bimbel-cbt-ugm"
+          content="https://leskedokteran.com/persiapan-cbt-ugm"
         />
         <meta
           property="og:image"
-          content="https://bimbelsupercamp.com/images/banner.webp"
+          content="https://leskedokteran.com/images/banner.webp"
         />
 
         {/* Schema Markup JSON-LD: Untuk Rich Snippets agar Google menampilkan FAQ */}
@@ -78,7 +75,7 @@ const HalamanCbtUgm = () => {
               provider: {
                 "@type": "EducationalOrganization",
                 name: "Bimbel LPS",
-                url: "https://bimbelsupercamp.com",
+                url: "https://leskedokteran.com",
               },
               description:
                 "Program bimbingan belajar khusus untuk persiapan ujian mandiri CBT UGM (UTUL UGM).",

@@ -23,7 +23,7 @@ const ListKecHalamanPtn = () => {
           <Link
             className="btn-kota"
             key={index}
-            to={`/bimbingan-masuk-ptn/${item.slug}`}>
+            to={`/bimbingan-ptn-di-kecamatan/${item.slug}`}>
             {item.kecamatan}
           </Link>
         ))}

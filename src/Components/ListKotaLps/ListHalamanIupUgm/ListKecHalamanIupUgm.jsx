@@ -24,7 +24,7 @@ const ListKecHalamanIupUgm = () => {
           <Link
             className="btn-kota"
             key={index}
-            to={`/bimbel-les-privat-iup-ugm/${item.slug}`}>
+            to={`/bimbingan-iup-ugm-di-kecamatan/${item.slug}`}>
             {item.kecamatan}
           </Link>
         ))}

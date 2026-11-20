@@ -30,7 +30,7 @@ const ListKotaHalamanSimakUi = () => {
               className="btn-kota"
               key={index}
               onClick={() => {
-                window.location.href = `/les-privat-simak-ui/${item.slug}`;
+                window.location.href = `/les-simak-ui-di-kota/${item.slug}`;
               }}
             >
               {item.kota}

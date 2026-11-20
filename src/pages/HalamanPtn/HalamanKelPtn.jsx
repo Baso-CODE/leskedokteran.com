@@ -24,7 +24,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
 
-const DOMAIN = "https://bimbelsupercamp.com";
+const DOMAIN = "https://leskedokteran.com";
 
 const HalamanKelPtn = () => {
   // =========================================
@@ -44,7 +44,7 @@ const HalamanKelPtn = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `${DOMAIN}/guru-bimbel-masuk-ptn/${encodeURIComponent(slugKelurahan)}`;
+  const canonicalUrl = `${DOMAIN}/guru-privat-ptn-di-kelurahan/${encodeURIComponent(slugKelurahan)}`;
 
   // =========================================
   // SEO METADATA

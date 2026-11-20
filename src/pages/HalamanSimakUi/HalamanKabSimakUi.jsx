@@ -25,7 +25,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
 
-const DOMAIN = "https://bimbelsupercamp.com";
+const DOMAIN = "https://leskedokteran.com";
 
 const HalamanKabSimakUi = () => {
   // =========================================
@@ -45,7 +45,7 @@ const HalamanKabSimakUi = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `${DOMAIN}/bimbel-privat-simak-ui/${encodeURIComponent(slugKabupaten)}`;
+  const canonicalUrl = `${DOMAIN}/bimbel-simak-ui-di-kabupaten/${encodeURIComponent(slugKabupaten)}`;
 
   // =========================================
   // SEO METADATA

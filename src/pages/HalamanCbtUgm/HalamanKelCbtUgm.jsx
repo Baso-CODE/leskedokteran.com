@@ -23,7 +23,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
 
-const DOMAIN = "https://bimbelsupercamp.com";
+const DOMAIN = "https://leskedokteran.com";
 
 const HalamanKelCbtUgm = () => {
   // =========================================
@@ -43,7 +43,7 @@ const HalamanKelCbtUgm = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `${DOMAIN}/guru-les-privat-cbt-ugm/${encodeURIComponent(slugKelurahan)}`;
+  const canonicalUrl = `${DOMAIN}/guru-cbt-ugm-di-kelurahan/${encodeURIComponent(slugKelurahan)}`;
 
   // =========================================
   // SEO METADATA

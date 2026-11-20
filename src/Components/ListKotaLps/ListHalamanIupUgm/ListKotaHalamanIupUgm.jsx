@@ -26,7 +26,7 @@ const ListKotaHalamanIupUgm = () => {
               className="btn-kota"
               key={index}
               onClick={() => {
-                window.location.href = `/bimbel-privat-iup-ugm/${item.slug}`;
+                window.location.href = `/bimbel-iup-ugm-di-kota/${item.slug}`;
               }}>
               {item.kota}
             </Link>

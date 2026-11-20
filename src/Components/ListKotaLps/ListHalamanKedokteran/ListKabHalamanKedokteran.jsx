@@ -20,7 +20,7 @@ const ListKabHalamanKedokteran = () => {
       <div className="parent-list-kota-lps">
         {kabupaten.map((item, index) => (
           <Link
-            to={`/bimbingan-masuk-kedokteran/${item.slug}`}
+            to={`/bimbel-kedokteran-di-kabupaten/${item.slug}`}
             className="btn-kota"
             key={index}>
             {item.kota_kabupaten}

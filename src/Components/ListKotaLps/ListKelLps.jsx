@@ -23,7 +23,7 @@ const ListKelLps = () => {
           <Link
             className="btn-kota"
             key={index}
-            to={`/bimbingan-privat-supercamp-utbk-snbt/${item.slug}`}>
+            to={`/les-utbk-snbt-di-kelurahan/${item.slug}`}>
             {item.kelurahan}
           </Link>
         ))}

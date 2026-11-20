@@ -21,7 +21,7 @@ const ListKabHalamanIupUgm = () => {
       <div className="parent-list-kota-lps">
         {kabupaten.map((item, index) => (
           <Link
-            to={`/les-privat-iup-ugm/${item.slug}`}
+            to={`/les-iup-ugm-di-kabupaten/${item.slug}`}
             className="btn-kota"
             key={index}>
             {item.kota_kabupaten}

@@ -25,7 +25,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
 
-const DOMAIN = "https://bimbelsupercamp.com";
+const DOMAIN = "https://leskedokteran.com";
 
 const HalamanKotaIupUgm = () => {
   // =========================================
@@ -45,7 +45,7 @@ const HalamanKotaIupUgm = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `${DOMAIN}/bimbel-privat-iup-ugm/${encodeURIComponent(slugKota)}`;
+  const canonicalUrl = `${DOMAIN}/bimbel-iup-ugm-di-kota/${encodeURIComponent(slugKota)}`;
 
   // =========================================
   // SEO METADATA

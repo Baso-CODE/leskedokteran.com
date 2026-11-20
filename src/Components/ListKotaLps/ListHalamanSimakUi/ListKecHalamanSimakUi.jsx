@@ -34,7 +34,7 @@ const ListKecHalamanSimakUi = () => {
           <Link
             className="btn-kota"
             key={index}
-            to={`/bimbingan-simak-ui/${item.slug}`}
+            to={`/bimbingan-simak-ui-di-kecamatan/${item.slug}`}
           >
             {item.kecamatan}
           </Link>

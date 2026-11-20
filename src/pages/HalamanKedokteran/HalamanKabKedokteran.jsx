@@ -25,7 +25,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
 
-const DOMAIN = "https://bimbelsupercamp.com";
+const DOMAIN = "https://leskedokteran.com";
 
 const HalamanKabKedokteran = () => {
   // =========================================
@@ -45,7 +45,7 @@ const HalamanKabKedokteran = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `${DOMAIN}/bimbingan-masuk-kedokteran/${encodeURIComponent(slugKabupaten)}`;
+  const canonicalUrl = `${DOMAIN}/bimbel-kedokteran-di-kabupaten/${encodeURIComponent(slugKabupaten)}`;
 
   // =========================================
   // SEO METADATA

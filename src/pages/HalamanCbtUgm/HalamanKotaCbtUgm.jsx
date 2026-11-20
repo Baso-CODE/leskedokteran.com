@@ -25,7 +25,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
 
-const DOMAIN = "https://bimbelsupercamp.com";
+const DOMAIN = "https://leskedokteran.com";
 
 const HalamanKotaCbtUgm = () => {
   // =========================================
@@ -45,7 +45,7 @@ const HalamanKotaCbtUgm = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `${DOMAIN}/les-privat-cbt-ugm/${encodeURIComponent(slugKota)}`;
+  const canonicalUrl = `${DOMAIN}/les-cbt-ugm-di-kota/${encodeURIComponent(slugKota)}`;
 
   // =========================================
   // SEO METADATA

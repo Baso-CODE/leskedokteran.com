@@ -47,7 +47,7 @@ const HalamanKotaLps = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `https://bimbelsupercamp.com/bimbel-privat-supercamp-utbk-snbt/${encodeURIComponent(slugKota)}`;
+  const canonicalUrl = `https://leskedokteran.com/bimbel-utbk-snbt-di-kota/${encodeURIComponent(slugKota)}`;
 
   // =========================================
   // SEO METADATA
@@ -90,7 +90,7 @@ const HalamanKotaLps = () => {
 
         <meta
           property="og:image"
-          content="https://bimbelsupercamp.com/images/banner.webp"
+          content="https://leskedokteran.com/images/banner.webp"
         />
 
         {/* ===================================== */}
@@ -118,7 +118,7 @@ const HalamanKotaLps = () => {
             isPartOf: {
               "@type": "WebSite",
               name: "Bimbel Supercamp",
-              url: "https://bimbelsupercamp.com/",
+              url: "https://leskedokteran.com/",
             },
           })}
         </script>

@@ -35,7 +35,7 @@ const ListKecLps = () => {
           <Link
             className="btn-kota"
             key={index}
-            to={`/guru-privat-supercamp-utbk-snbt/${item.slug}`}>
+            to={`/guru-utbk-snbt-di-kecamatan/${item.slug}`}>
             {item.kecamatan}
           </Link>
         ))}

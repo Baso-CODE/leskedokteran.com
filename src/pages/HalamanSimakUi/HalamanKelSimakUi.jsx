@@ -24,7 +24,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
 
-const DOMAIN = "https://bimbelsupercamp.com";
+const DOMAIN = "https://leskedokteran.com";
 
 const HalamanKelSimakUi = () => {
   // =========================================
@@ -44,7 +44,7 @@ const HalamanKelSimakUi = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `${DOMAIN}/guru-les-privat-simak-ui/${encodeURIComponent(slugKelurahan)}`;
+  const canonicalUrl = `${DOMAIN}/guru-simak-ui-di-kelurahan/${encodeURIComponent(slugKelurahan)}`;
 
   // =========================================
   // SEO METADATA
