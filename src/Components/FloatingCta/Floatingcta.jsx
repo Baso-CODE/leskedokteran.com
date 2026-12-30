@@ -4,7 +4,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { useCallback, useEffect, useRef, useState } from "react";
 import "./Floatingcta.css";
 
-const WEBSITE_URL = "https://supercampmatrix.com/";
+const WEBSITE_URL = "https://leskedokteran.com/";
 const STORAGE_KEY = "supercamp_cs_rotation";
 
 const customerServices = [
@@ -61,14 +61,12 @@ const getRotatedCustomerServices = () => {
 const Floatingcta = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isClosing, setIsClosing] = useState(false);
-  const [rotatedCS, setRotatedCS] = useState(customerServices);
+  const [rotatedCS] = useState(getRotatedCustomerServices);
 
   const containerRef = useRef(null);
   const closeTimerRef = useRef(null);
 
   useEffect(() => {
-    setRotatedCS(getRotatedCustomerServices());
-
     return () => {
       if (closeTimerRef.current) {
         clearTimeout(closeTimerRef.current);
