@@ -1,44 +1,49 @@
-import { useEffect, useState } from "react";
+import { Suspense, lazy, useEffect, useState } from "react";
 import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import LoadingBar from "react-top-loading-bar";
 import "./App.css";
 import Floatingcta from "./Components/FloatingCta/Floatingcta";
 import Footer from "./Components/Footer/Footer";
 import NavbarLps from "./Components/NavbarLps/NavbarLps";
-import HalamanCbtUgm from "./pages/HalamanCbtUgm/HalamanCbtUgm";
-import HalamanKabCbtUgm from "./pages/HalamanCbtUgm/HalamanKabCbtUgm";
-import HalamanKecCbtUgm from "./pages/HalamanCbtUgm/HalamanKecCbtUgm";
-import HalamanKelCbtUgm from "./pages/HalamanCbtUgm/HalamanKelCbtUgm";
-import HalamanKotaCbtUgm from "./pages/HalamanCbtUgm/HalamanKotaCbtUgm";
-import HalamanIupUgm from "./pages/HalamanIupUgm/HalamanIupUgm";
-import HalamanKabIupUgm from "./pages/HalamanIupUgm/HalamanKabIupUgm";
-import HalamanKecIupUgm from "./pages/HalamanIupUgm/HalamanKecIupUgm";
-import HalamanKelIupUgm from "./pages/HalamanIupUgm/HalamanKelIupUgm";
-import HalamanKotaIupUgm from "./pages/HalamanIupUgm/HalamanKotaIupUgm";
-import HalamanKabLps from "./pages/HalamanKabLps/HalamanKabLps";
-import HalamanKecLps from "./pages/HalamanKecLps/HalamanKecLps";
-import HalamanKabKedokteran from "./pages/HalamanKedokteran/HalamanKabKedokteran";
-import HalamanKecKedokteran from "./pages/HalamanKedokteran/HalamanKecKedokteran";
-import HalamanKedokteran from "./pages/HalamanKedokteran/HalamanKedokteran";
-import HalamanKelKedokteran from "./pages/HalamanKedokteran/HalamanKelKedokteran";
-import HalamanKotaKedokteran from "./pages/HalamanKedokteran/HalamanKotaKedokteran";
-import HalamanKelLps from "./pages/HalamanKelLps/HalamanKelLps";
-import HalamanKotaLps from "./pages/HalamanKotaLps/HalamanKotaLps";
-import HalamanKabPtn from "./pages/HalamanPtn/HalamanKabPtn";
-import HalamanKecPtn from "./pages/HalamanPtn/HalamanKecPtn";
-import HalamanKelPtn from "./pages/HalamanPtn/HalamanKelPtn";
-import HalamanKotaPtn from "./pages/HalamanPtn/HalamanKotaPtn";
-import HalamanPtn from "./pages/HalamanPtn/HalamanPtn";
-import HalamanKabSimakUi from "./pages/HalamanSimakUi/HalamanKabSimakUi";
-import HalamanKecSimakUi from "./pages/HalamanSimakUi/HalamanKecSimakUi";
-import HalamanKelSimakUi from "./pages/HalamanSimakUi/HalamanKelSimakUi";
-import HalamanKotaSimakUi from "./pages/HalamanSimakUi/HalamanKotaSimakUi";
-import HalamanSimakUi from "./pages/HalamanSimakUi/HalamanSimakUi";
 import HomePage from "./pages/Homepage/HomePage";
 import RouteCanonical from "./helper/seo/RouteCanonical";
 import RouteBreadcrumb from "./helper/seo/RouteBreadcrumb";
-import NotFound from "./pages/NotFound/NotFound";
-import { Registrasi } from "./pages/Registrasi/Registrasi";
+
+const HalamanCbtUgm = lazy(() => import("./pages/HalamanCbtUgm/HalamanCbtUgm"));
+const HalamanKabCbtUgm = lazy(() => import("./pages/HalamanCbtUgm/HalamanKabCbtUgm"));
+const HalamanKecCbtUgm = lazy(() => import("./pages/HalamanCbtUgm/HalamanKecCbtUgm"));
+const HalamanKelCbtUgm = lazy(() => import("./pages/HalamanCbtUgm/HalamanKelCbtUgm"));
+const HalamanKotaCbtUgm = lazy(() => import("./pages/HalamanCbtUgm/HalamanKotaCbtUgm"));
+const HalamanIupUgm = lazy(() => import("./pages/HalamanIupUgm/HalamanIupUgm"));
+const HalamanKabIupUgm = lazy(() => import("./pages/HalamanIupUgm/HalamanKabIupUgm"));
+const HalamanKecIupUgm = lazy(() => import("./pages/HalamanIupUgm/HalamanKecIupUgm"));
+const HalamanKelIupUgm = lazy(() => import("./pages/HalamanIupUgm/HalamanKelIupUgm"));
+const HalamanKotaIupUgm = lazy(() => import("./pages/HalamanIupUgm/HalamanKotaIupUgm"));
+const HalamanKabLps = lazy(() => import("./pages/HalamanKabLps/HalamanKabLps"));
+const HalamanKecLps = lazy(() => import("./pages/HalamanKecLps/HalamanKecLps"));
+const HalamanKabKedokteran = lazy(() => import("./pages/HalamanKedokteran/HalamanKabKedokteran"));
+const HalamanKecKedokteran = lazy(() => import("./pages/HalamanKedokteran/HalamanKecKedokteran"));
+const HalamanKedokteran = lazy(() => import("./pages/HalamanKedokteran/HalamanKedokteran"));
+const HalamanKelKedokteran = lazy(() => import("./pages/HalamanKedokteran/HalamanKelKedokteran"));
+const HalamanKotaKedokteran = lazy(() => import("./pages/HalamanKedokteran/HalamanKotaKedokteran"));
+const HalamanKelLps = lazy(() => import("./pages/HalamanKelLps/HalamanKelLps"));
+const HalamanKotaLps = lazy(() => import("./pages/HalamanKotaLps/HalamanKotaLps"));
+const HalamanKabPtn = lazy(() => import("./pages/HalamanPtn/HalamanKabPtn"));
+const HalamanKecPtn = lazy(() => import("./pages/HalamanPtn/HalamanKecPtn"));
+const HalamanKelPtn = lazy(() => import("./pages/HalamanPtn/HalamanKelPtn"));
+const HalamanKotaPtn = lazy(() => import("./pages/HalamanPtn/HalamanKotaPtn"));
+const HalamanPtn = lazy(() => import("./pages/HalamanPtn/HalamanPtn"));
+const HalamanKabSimakUi = lazy(() => import("./pages/HalamanSimakUi/HalamanKabSimakUi"));
+const HalamanKecSimakUi = lazy(() => import("./pages/HalamanSimakUi/HalamanKecSimakUi"));
+const HalamanKelSimakUi = lazy(() => import("./pages/HalamanSimakUi/HalamanKelSimakUi"));
+const HalamanKotaSimakUi = lazy(() => import("./pages/HalamanSimakUi/HalamanKotaSimakUi"));
+const HalamanSimakUi = lazy(() => import("./pages/HalamanSimakUi/HalamanSimakUi"));
+const NotFound = lazy(() => import("./pages/NotFound/NotFound"));
+const Registrasi = lazy(() =>
+  import("./pages/Registrasi/Registrasi").then((module) => ({
+    default: module.Registrasi,
+  })),
+);
 
 function ScrollToTop() {
   const location = useLocation();
@@ -66,6 +71,7 @@ function App() {
           onLoaderFinished={() => setProgress(0)}
         />
         <Floatingcta />
+        <Suspense fallback={null}>
         <Routes>
           <Route
             exact
@@ -225,6 +231,7 @@ function App() {
             element={<HalamanKelIupUgm />}></Route>
           <Route path="*" element={<NotFound />} />
         </Routes>
+        </Suspense>
         <Footer />
       </BrowserRouter>
     </>

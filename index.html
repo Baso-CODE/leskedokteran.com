@@ -11,12 +11,10 @@
     <meta name="theme-color" content="#17337C" />
 
     <!-- ========================================= -->
-    <!-- GOOGLE ANALYTICS 4 + GOOGLE ADS -->
+    <!-- GOOGLE ANALYTICS 4 + GOOGLE ADS + GOOGLE TAG MANAGER -->
+    <!-- Konfigurasi tetap sama. Script pihak ketiga dimuat setelah halaman    -->
+    <!-- selesai dimuat (idle) agar tidak menghambat render dan interaksi awal. -->
     <!-- ========================================= -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-TEW4HP1ST5"></script>
-
     <script>
       window.dataLayer = window.dataLayer || [];
 
@@ -31,32 +29,52 @@
 
       // Google Ads
       gtag("config", "AW-456818052");
-    </script>
 
-    <!-- ========================================= -->
-    <!-- GOOGLE TAG MANAGER -->
-    <!-- ========================================= -->
-    <script>
-      (function (w, d, s, l, i) {
-        w[l] = w[l] || [];
+      // Google Tag Manager
+      window.dataLayer.push({
+        "gtm.start": new Date().getTime(),
+        event: "gtm.js",
+      });
 
-        w[l].push({
-          "gtm.start": new Date().getTime(),
-          event: "gtm.js",
+      (function () {
+        var started = false;
+
+        function loadScript(src) {
+          var el = document.createElement("script");
+          el.async = true;
+          el.src = src;
+          document.head.appendChild(el);
+        }
+
+        function start() {
+          if (started) return;
+          started = true;
+          loadScript(
+            "https://www.googletagmanager.com/gtag/js?id=G-TEW4HP1ST5",
+          );
+          loadScript("https://www.googletagmanager.com/gtm.js?id=GTM-MZ5329X8");
+        }
+
+        function schedule() {
+          if ("requestIdleCallback" in window) {
+            window.requestIdleCallback(start, { timeout: 3500 });
+          } else {
+            window.setTimeout(start, 2500);
+          }
+        }
+
+        if (document.readyState === "complete") {
+          schedule();
+        } else {
+          window.addEventListener("load", schedule);
+        }
+
+        ["pointerdown", "keydown", "scroll", "touchstart"].forEach(function (name) {
+          window.addEventListener(name, start, { once: true, passive: true });
         });
-
-        var f = d.getElementsByTagName(s)[0],
-          j = d.createElement(s),
-          dl = l != "dataLayer" ? "&l=" + l : "";
-
-        j.async = true;
-
-        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
-
-        f.parentNode.insertBefore(j, f);
-      })(window, document, "script", "dataLayer", "GTM-MZ5329X8");
+      })();
     </script>
-    <!-- End Google Tag Manager -->
+    <!-- End Google Analytics / Tag Manager -->
 
     <!-- ========================================= -->
     <!-- FAVICON & WEB APP -->
@@ -142,15 +160,44 @@
     <meta data-rh="true" name="robots" content="index, follow, max-image-preview:large" />
 
     <!-- ========================================= -->
-    <!-- GOOGLE FONTS -->
+    <!-- FONTS -->
+    <!-- Poppins di-host sendiri (/fonts). Material Symbols hanya memuat 3 ikon yang dipakai. -->
     <!-- ========================================= -->
+    <link
+      rel="preload"
+      href="/fonts/poppins-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin />
+
+    <link
+      rel="preload"
+      href="/fonts/poppins-latin-700-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin />
+
+    <link
+      rel="preload"
+      as="image"
+      href="/src/assets/Supercamp/MOB_JUMBOTRON.jpg"
+      media="(max-width: 896px)"
+      fetchpriority="high" />
+
+    <link
+      rel="preload"
+      as="image"
+      href="/src/assets/Supercamp/Jumbotron.jpg"
+      media="(min-width: 897px)"
+      fetchpriority="high" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=call,check_small,picture_as_pdf" />
   </head>
 
   <body>

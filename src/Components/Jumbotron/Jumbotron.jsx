@@ -13,13 +13,20 @@ const JumbotronLps = () => {
     <div className="jumbotron-container">
       {/* Optimasi Jumbotron: Browser hanya akan download salah satu */}
       <picture className="jumbotron-picture">
-        <source media="(max-width: 896px)" srcSet={mobJumbotron} />
+        <source
+          media="(max-width: 896px)"
+          srcSet={mobJumbotron}
+          width="1000"
+          height="1162"
+        />
         <img
           src={jumbotron}
           alt="Program bimbel masuk PTN 2027 untuk persiapan UTBK SNBT dan Kedokteran melalui Supercamp Matrix"
           className="jumbotron-main"
+          width="1920"
+          height="910"
           loading="eager"
-          fetchpriority="high"
+          fetchPriority="high"
         />
       </picture>
 
