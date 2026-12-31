@@ -3,7 +3,7 @@ import fasilitasCamp from "../../assets/Supercamp/fasilitas_sc/fasilitas.webp";
 import dave_1 from "../../assets/Supercamp/venue/sc_lps_1.jpeg";
 import dave_2 from "../../assets/Supercamp/venue/sc_lps_2.jpeg";
 import dave_3 from "../../assets/Supercamp/venue/sc_lps_3.jpeg";
-import dave_4 from "../../assets/Supercamp/venue/sc_lps_4.png";
+import dave_4 from "../../assets/Supercamp/venue/sc_lps_4.webp";
 import "./FasilitasScLps.css";
 
 const FasilitasScLps = ({ as = "h2" }) => {
