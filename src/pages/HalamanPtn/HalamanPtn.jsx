@@ -31,8 +31,6 @@ const HalamanPtn = () => {
           Bimbel & Les Privat Masuk PTN 2027 - Spesialis Kedokteran & PTN
           Favorit
         </title>
-        <meta charSet="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
         {/* Meta Description - Mengandung Fitur Unggulan & Social Proof */}
         <meta
@@ -110,6 +108,8 @@ const HalamanPtn = () => {
         </script>
       </Helmet>
 
+      <h1 className="seo-sr-only">Bimbel & Les Privat Masuk PTN 2027</h1>
+
       <JumbotronLps />
       <LulusanLps />
       <AlumniKedokteranLps />
@@ -117,7 +117,7 @@ const HalamanPtn = () => {
       <BenefitScLps />
       <KerjasamaHotel />
       <TargetBelajarLps />
-      <FasilitasScLps as="h1" />
+      <FasilitasScLps />
       <PaketSupercampLps />
       <PaketBelajarSnbtNew />
       <WaktuPelaksanaanSc />

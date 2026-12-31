@@ -30,8 +30,6 @@ const HalamanSimakUi = () => {
         {/* Anti-Error Title: Menggunakan satu string utuh agar aman di React Helmet */}
         <title>{`Bimbel & Les Privat SIMAK UI 2027 - Spesialis Kelas Reguler & KKI`}</title>
 
-        <meta charSet="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
         {/* Meta Description: Fokus pada spesialisasi, modul, dan hasil lulusan */}
         <meta
@@ -100,6 +98,8 @@ const HalamanSimakUi = () => {
           ])}
         </script>
       </Helmet>
+
+      <h1 className="seo-sr-only">Bimbel & Les Privat SIMAK UI 2027</h1>
       <JumbotronLps />
       <LulusanLps />
       <AlumniKedokteranLps />
@@ -107,7 +107,7 @@ const HalamanSimakUi = () => {
       <BenefitScLps />
       <KerjasamaHotel />
       <TargetBelajarLps />
-      <FasilitasScLps as="h1" />
+      <FasilitasScLps />
       <PaketSupercampLps />
       <PaketBelajarSnbtNew />
       <WaktuPelaksanaanSc />

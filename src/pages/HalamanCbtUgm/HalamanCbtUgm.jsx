@@ -30,8 +30,6 @@ const HalamanCbtUgm = () => {
         {/* Anti-Error Title: String tunggal di dalam kurung kurawal */}
         <title>{`Bimbel & Les Privat CBT UGM 2027 - Spesialis Lolos UTUL UGM #1`}</title>
 
-        <meta charSet="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
         {/* Meta Description: Hybrid Keyword + Target CBT UGM + Keunggulan Program */}
         <meta
@@ -100,6 +98,8 @@ const HalamanCbtUgm = () => {
           ])}
         </script>
       </Helmet>
+
+      <h1 className="seo-sr-only">Bimbel & Les Privat CBT UGM 2027</h1>
       <JumbotronLps />
       <LulusanLps />
       <AlumniKedokteranLps />
@@ -107,7 +107,7 @@ const HalamanCbtUgm = () => {
       <BenefitScLps />
       <KerjasamaHotel />
       <TargetBelajarLps />
-      <FasilitasScLps as="h1" />
+      <FasilitasScLps />
       <PaketSupercampLps />
       <PaketBelajarSnbtNew />
       <WaktuPelaksanaanSc />

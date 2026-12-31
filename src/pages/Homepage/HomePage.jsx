@@ -31,8 +31,6 @@ const HomePage = () => {
         <title>
           Bimbel Supercamp UTBK SNBT 2027 & Les Privat PTN - Bimbel LPS
         </title>
-        <meta charSet="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta
           name="description"
           content="Program Supercamp Matrix & Les Privat Intensif masuk Kedokteran serta PTN Favorit (UI, UGM, ITB, UNDIP). Metode karantina & guru datang ke rumah. Garansi kualitas terbaik!"
@@ -55,9 +53,8 @@ const HomePage = () => {
         />
         <meta
           property="og:image"
-          content="https://leskedokteran.com/og-image.jpg"
-        />{" "}
-        {/* Ganti dengan URL gambar promo Anda */}
+          content="https://leskedokteran.com/images/banner.webp"
+        />
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Bimbel Supercamp UTBK SNBT 2027" />
@@ -72,7 +69,7 @@ const HomePage = () => {
             "@type": "EducationalOrganization",
             name: "Bimbel LPS - Supercamp Matrix",
             url: "https://leskedokteran.com/",
-            logo: "https://apps.lesprivatmasukptn.com/images/LOGO2.webp",
+            logo: "https://leskedokteran.com/images/LOGO2.webp",
             description:
               "Bimbel persiapan masuk PTN dan Kedokteran terbaik di Indonesia.",
             address: {
@@ -91,6 +88,7 @@ const HomePage = () => {
 
       {/* Konten tetap sama, pastikan komponen di dalamnya menggunakan tag semantik (h1, h2, section) */}
       <main>
+        <h1 className="seo-sr-only">Bimbel Supercamp UTBK SNBT 2027 & Les Privat PTN</h1>
         <JumbotronLps />
         <LulusanLps />
         <AlumniPtnLps />
@@ -98,7 +96,7 @@ const HomePage = () => {
         <FasilitasSupercamp />
         <KerjasamaHotel />
         <TargetBelajarLps />
-        <FasilitasScLps as="h1" />
+        <FasilitasScLps />
         <PaketSupercampLps />
         <PaketBelajarSnbtNew />
         <WaktuPelaksanaanSc />
