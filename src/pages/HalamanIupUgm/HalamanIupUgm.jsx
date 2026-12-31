@@ -30,8 +30,6 @@ const HalamanIupUgm = () => {
         {/* Anti-Error Title: String tunggal di dalam kurung kurawal */}
         <title>{`Bimbel & Les Privat IUP UGM 2027 - Spesialis Intake 1, 2, & 3`}</title>
 
-        <meta charSet="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
         {/* Meta Description: Fokus pada urgensi, persiapan subtest (GMST/AcEPT), dan target FK/Non-FK */}
         <meta
@@ -101,6 +99,8 @@ const HalamanIupUgm = () => {
         </script>
       </Helmet>
 
+      <h1 className="seo-sr-only">Bimbel & Les Privat IUP UGM 2027</h1>
+
       <JumbotronLps />
       <LulusanLps />
       <AlumniKedokteranLps />
@@ -108,7 +108,7 @@ const HalamanIupUgm = () => {
       <BenefitScLps />
       <KerjasamaHotel />
       <TargetBelajarLps />
-      <FasilitasScLps as="h1" />
+      <FasilitasScLps />
       <PaketSupercampLps />
       <PaketBelajarSnbtNew />
       <WaktuPelaksanaanSc />

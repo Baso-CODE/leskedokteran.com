@@ -30,8 +30,6 @@ const HalamanKedokteran = () => {
         {/* Fix Title: Menggunakan string tunggal untuk menghindari error Helmet */}
         <title>{`Bimbel & Les Privat Masuk Kedokteran 2027 - Karantina Supercamp Matrix`}</title>
 
-        <meta charSet="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
         {/* Meta Description: Fokus pada urgensi, fasilitas, dan target kampus Top Tier */}
         <meta
@@ -100,6 +98,8 @@ const HalamanKedokteran = () => {
           ])}
         </script>
       </Helmet>
+
+      <h1 className="seo-sr-only">Bimbel & Les Privat Masuk Kedokteran 2027</h1>
       <JumbotronLps />
       <LulusanLps />
       <AlumniKedokteranLps />
@@ -107,7 +107,7 @@ const HalamanKedokteran = () => {
       <BenefitScLps />
       <KerjasamaHotel />
       <TargetBelajarLps />
-      <FasilitasScLps as="h1" />
+      <FasilitasScLps />
       <PaketSupercampLps />
       <PaketBelajarSnbtNew />
       <WaktuPelaksanaanSc />

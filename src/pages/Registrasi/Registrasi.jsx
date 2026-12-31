@@ -176,13 +176,21 @@ export const Registrasi = () => {
   return (
     <>
       <Helmet>
-        <html lang="id" />
+        <html lang="id-ID" />
         <title>Registrasi Siswa Baru | Supercamp Matrix UTBK SNBT 2027</title>
         <meta
           name="description"
           content="Daftar program Supercamp Matrix UTBK SNBT 2027, persiapan masuk Kedokteran dan PTN favorit, Privat Priority, Reguler, serta Online Class. Konsultasi langsung melalui WhatsApp."
         />
         <meta name="robots" content="index, follow" />
+        <meta
+          property="og:title"
+          content="Registrasi Siswa Baru | Supercamp Matrix UTBK SNBT 2027"
+        />
+        <meta
+          property="og:description"
+          content="Daftar program Supercamp Matrix UTBK SNBT 2027, persiapan masuk Kedokteran dan PTN favorit. Konsultasi langsung melalui WhatsApp."
+        />
         <link rel="canonical" href={`${WEBSITE_URL}registrasi`} />
       </Helmet>
 
